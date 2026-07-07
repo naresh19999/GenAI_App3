@@ -8,7 +8,9 @@ from langchain_community.utilities import SQLDatabase
 from dotenv import load_dotenv
 load_dotenv() 
 
-# Database connection parameters
+# -------------------------------
+# Database Configuration
+# -------------------------------
 db_user = "root"
 db_password = "root"
 db_host = "localhost"
